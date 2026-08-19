@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+[<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
@@ -708,3 +708,4 @@ onclick="chooseRank('MVP','۴۹,۰۰۰')">
 class="input"
 id="player"
 placeholder="🎮 نام
+](https://github.com/amirbangi2918-dot/MinecarftSite.git)
